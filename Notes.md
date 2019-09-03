@@ -21,3 +21,4 @@ improving learning with domain rules, [video](https://youtu.be/b8ABJZ7lfXU) , no
 ### Funda Mentals . 
 1. [eigenvalues and eigenvectors](https://medium.com/fintechexplained/what-are-eigenvalues-and-eigenvectors-a-must-know-concept-for-machine-learning-80d0fd330e47) vector that does not change with scaling, so great generalisation and yet expresses the data well
 1. [graph laplacian](https://samidavies.wordpress.com/2016/09/20/whats-up-with-the-graph-laplacian/) like partial differential equations discretized in the natural way
+1. k-means, density-based clustering, Normalized mutual information NMI, silhoutte coefficient
